@@ -59,6 +59,19 @@ curl -X POST https://cajusticewatch.com/api/mcp \
 
 See [cajusticewatch.com/ai](https://cajusticewatch.com/ai) for one-click setup in every major AI client.
 
+## Try these prompts
+
+Once your agent has the server, try:
+
+- *"Who are the top 10 California judges by CJP discipline severity, and what did each do?"*
+- *"Find every California DA whose office has been sued for Brady violations since 2015."*
+- *"Search CJP decisions for cases involving racial bias, with source links."*
+- *"List California law-enforcement officers who lost POST certification for dishonesty."*
+- *"Compare the misconduct profiles of the Los Angeles County DA and San Francisco DA."*
+- *"What public defenders in California have been sanctioned by the State Bar in the last 5 years?"*
+
+Every response cites a `source_url` you can verify — no hallucinated facts.
+
 ## Tools (15)
 
 | Tool | Purpose |
@@ -143,3 +156,7 @@ Listed as `com.cajusticewatch/cajusticewatch` v0.1.0 at [registry.modelcontextpr
 ## Status
 
 v0.1.0 — published 2026-05-16. Production-stable, queried in real-time by AI agents worldwide.
+
+---
+
+If you use this server, **star the repo** — it helps surface the project to other researchers, journalists, and AI-tool builders working on accountability data.
